@@ -1,0 +1,279 @@
+.fecha-expotec {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    max-width: 750px;
+    margin: 30px auto 15px;
+    padding: 25px;
+    border-radius: 16px;
+}
+
+.icono-calendario {
+    font-size: 40px;
+    flex-shrink: 0;
+}
+
+.info-fecha {
+    text-align: left;
+}
+
+.info-fecha h2 {
+    color: #101b40;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.fecha {
+    color: #d92535;
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.escuela {
+    color: #101b40;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.nombre-escuela {
+    color: #101b40;
+    font-size: .95rem;
+}
+
+.boton-historial {
+    text-align: center;
+    margin: 10px 15px 45px;
+}
+
+.boton-historial a {
+    display: inline-block;
+    background: #172e68;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-bottom: 4px solid #d92535;
+    transition: all .3s ease;
+}
+
+.boton-historial a:hover {
+    background: #d92535;
+    transform: translateY(-4px);
+}
+
+.minibio {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 0 25px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #303b55;
+}
+
+.box-Background + div.box-Background {
+    margin-top: 25px;
+}
+
+.h2 {
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+.h3 {
+    color: #e8edff;
+    font-size: 1.05rem;
+    font-weight: 400;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.proyectos {
+    display: block;
+    width: fit-content;
+    margin: 45px auto 10px;
+    font-size: 2.2rem;
+    color: #172e68;
+    letter-spacing: 3px;
+    border-bottom: 4px solid #d92535;
+    padding-bottom: 8px;
+    text-align: center;
+}
+
+.proyecto {
+    color: #606b80;
+    text-align: center;
+    font-size: 1.05rem;
+    font-weight: 400;
+    padding: 0 20px;
+    margin: 15px 0 30px;
+    -webkit-text-stroke: 0;
+    transition: color .3s ease;
+}
+
+.proyecto:hover {
+    color: #d92535;
+}
+
+body > h2 {
+    max-width: 850px;
+    margin: 15px auto;
+    padding: 22px 25px;
+    background-color: white;
+    color: #101b40;
+    border-left: 5px solid #d92535;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(20, 35, 75, .08);
+    font-size: 1.2rem;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+body > h2:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(20, 35, 75, .13);
+}
+
+.contacto {
+    background: #101b40;
+    color: white;
+    padding: 45px 20px;
+    margin-top: 50px;
+    border-top: 5px solid #d92535;
+    text-align: center;
+}
+
+.contacto h2 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.subtitulo-contacto {
+    color: #dce3f7;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.contenedor-contacto {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 35px;
+    text-align: left;
+}
+
+.info-contacto,
+.redes-contacto {
+    flex: 1;
+    min-width: 250px;
+}
+
+.contenedor-contacto h3 {
+    color: white;
+    border-bottom: 2px solid #d92535;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.info-contacto p {
+    color: #dce3f7;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.info-contacto a {
+    color: #dce3f7;
+    text-decoration: none;
+}
+
+.info-contacto a:hover {
+    color: white;
+}
+
+.redes-contacto a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    background: #172e68;
+    padding: 12px 18px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    border-left: 4px solid #d92535;
+    transition: .3s;
+}
+
+.redes-contacto a:hover {
+    background: #d92535;
+    transform: translateX(5px);
+}
+
+@media (max-width: 600px) {
+    .fecha-expotec {
+        margin: 20px 15px 10px;
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .icono-calendario {
+        font-size: 40px;
+    }
+
+    .fecha {
+        font-size: 1rem;
+    }
+
+    .nombre-escuela {
+        font-size: .85rem;
+    }
+
+    .boton-historial {
+        margin: 10px 15px 35px;
+    }
+
+    .boton-historial a {
+        font-size: .85rem;
+        padding: 13px 18px;
+    }
+
+    .minibio {
+        font-size: 1rem;
+    }
+
+    .h2 {
+        font-size: 1.5rem;
+    }
+
+    .h3 {
+        font-size: .95rem;
+    }
+
+    .proyectos {
+        font-size: 1.8rem;
+    }
+
+    body > h2 {
+        margin: 12px 18px;
+        font-size: 1.05rem;
+    }
+
+    .contacto h2 {
+        font-size: 1.5rem;
+    }
+
+    .contenedor-contacto {
+        text-align: center;
+    }
+
+    .contenedor-contacto h3 {
+        margin-top: 15px;
+    }
+}

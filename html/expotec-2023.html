@@ -3,15 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/galeria.css">
     <title>Expotec 2023</title>
 </head>
 
 <body>
 
     <div class="box-Background">
-        <h1 class="titulo">Expotec 2023</h1>
-    </div>
+    <img class="logo" src="../imagenes/logo-Photoroom.png" alt="Logo de la escuela">
+    <h1 class="titulo">Expotec 2023</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html#orientaciones">Orientaciones</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</div>
 
     <section class="galeria-anio">
         <h2>GALERÍA DE FOTOS</h2>
@@ -47,14 +56,19 @@
     </div>
 
     <div class="visor-imagen" id="visorImagen">
-    <button class="cerrar-visor" id="cerrarVisor" aria-label="Cerrar">×</button>
-    <button class="flecha-visor anterior" id="imagenAnterior" aria-label="Imagen anterior">❮</button>
-    <img id="imagenAmpliada" src="" alt="Fotografía ampliada">
-    <button class="flecha-visor siguiente" id="imagenSiguiente" aria-label="Imagen siguiente">❯</button>
-    <p id="contadorImagen"></p>
+        <button class="cerrar-visor" id="cerrarVisor" aria-label="Cerrar">×</button>
+        <button class="flecha-visor anterior" id="imagenAnterior" aria-label="Imagen anterior">❮</button>
+        <img id="imagenAmpliada" src="" alt="Fotografía ampliada">
+        <button class="flecha-visor siguiente" id="imagenSiguiente" aria-label="Imagen siguiente">❯</button>
+        <p id="contadorImagen"></p>
 </div>
 
-    <footer>Expotec 2026</footer>
+    <footer>
+        © 2026 EXPOTEC – Escuela de Educación Secundaria Técnica N.º 1
+        Desarrollado por alumnos de 7mo 5ta.
+        Proyecto realizado en el marco de la formación técnica.
+    </footer>
+
     <script src="../js/galeria.js"></script>
 
 </body>
