@@ -47,3 +47,8 @@ document.addEventListener("keydown", (evento) => {
     if (evento.key === "ArrowLeft") mostrarImagen(indiceActual - 1);
     if (evento.key === "ArrowRight") mostrarImagen(indiceActual + 1);
 });
+
+// Bloquea el clic derecho en toda la página
+document.addEventListener("contextmenu", function (evento) {
+    evento.preventDefault();
+});
